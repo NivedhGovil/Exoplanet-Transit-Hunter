@@ -27,8 +27,10 @@ I tested my knowldge with 3 questions:
 2. Your program will never find a planet like the Earth in this data. Explain why in two sentences.
 
 
-I then applied my newly learnt knowledge to understand the flux graph. I coded ```outputs/first-look/first-look.py```. I revised concepts of Matplotlib, csv and Pathlib to plot graphs comparing the step with the flux. 
+I then applied my newly learnt knowledge to understand the flux graph. I coded ```outputs/first-look/first-look.py```. I revised concepts of Matplotlib, csv and Pathlib to plot graphs comparing the step with the flux, which is saved in ```outputs/first-look/flux.png```
+
 Observations: 
+a non-exoplanet star (that is, label 1) usually has continuous, straight, irregular flux noise and irregular dips. Some are high, some are low, but exoplanet stars usually have varying flux, and their dips are sometimes moderately irregular. They repeat at a period of time. 
 
 
 
