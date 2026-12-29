@@ -1,5 +1,11 @@
 import matplotlib.pyplot as plt
 import csv
+from pathlib import Path
+
+test_path = Path(__file__).parent/ "data" / "exoTest.csv"
+# fig,ax = plt.subplots(figsize=(10,5))
 
 
-fig,ax = plt.subplots(figsize=(10,5))
+with test_path.open("r") as file: 
+    for line in csv.reader(file):
+        print(line)
