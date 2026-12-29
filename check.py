@@ -30,7 +30,7 @@ with test_path.open("r") as file:
     ax.plot(times,flux)
     ax.set_ylabel("Flux", fontsize=15)
     ax.set_xlabel("Step number", fontsize=15)
-    ax.set_title(f"")
+    ax.set_title(f" Row: 1 Label:{first_star[0]}")
     plt.show()
 
 
