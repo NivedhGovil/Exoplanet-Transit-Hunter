@@ -1,7 +1,7 @@
 # Journal
 
 
-## 29 November, 2026
+## 29 November, 2026 (3.5hrs)
 
 I went through the physics behind the project. The notes I made is in ```Notes.md```
 
