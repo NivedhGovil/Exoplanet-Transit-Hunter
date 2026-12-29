@@ -107,9 +107,8 @@ $$
  
 The mean has a weakness: one bad value drags it a long way (Figure 6). The median, the middle value once the list is sorted, does not care how far away a bad value is. The same idea gives a spread that bad values cannot drag, the median absolute deviation (MAD):
  
-$$
-\mathrm{MAD} = \operatorname{median}\bigl(\,|x_{i} - \operatorname{median}(x)|\,\bigr),\qquad \sigma \approx 1.4826 \times \mathrm{MAD}
-$$
+$$\mathrm{MAD} = \operatorname{median}(|x_i - \operatorname{median}(x)|), \quad \hat{\sigma} \approx 1.4826 \times \mathrm{MAD}$$
+
  
 For ordinary random noise, 1.4826 × MAD equals the standard deviation σ (the Greek letter sigma), the usual measure of spread. That number is what your noise_level function returns.
  
