@@ -31,7 +31,7 @@ with test_path.open("r") as file:
     plt.ylabel("Flux", fontsize=15)
     plt.xlabel("Step number", fontsize=15)
     plt.title(f" Row: 1 Label:{first_star[0]}")
-    plt.show()
+    
 
 
 
