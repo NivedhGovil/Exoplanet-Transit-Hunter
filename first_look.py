@@ -46,7 +46,7 @@ with test_path.open("r") as file:
         plt.plot(times,flux)
         plt.ylabel("Flux", fontsize=15)
         plt.xlabel("Step number", fontsize=15)
-        plt.title(f"Row {row_num}, Label {reader[0]}")
+        plt.title(f"Row {row_num}, Label {star[0]}")
     
         plt.show()
 
