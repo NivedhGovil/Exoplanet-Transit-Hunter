@@ -2,22 +2,27 @@ import matplotlib.pyplot as plt
 import csv
 from pathlib import Path
 import numpy as np
-
+import random
 
 
 test_path = Path(__file__).parent/ "data" / "exoTest.csv"
 
-plt.plot(figsize=(8, 4))
 
 
 
 with test_path.open("r") as file: 
+
+
     reader = csv.reader(file)
     
     header = next(reader)
 
-    first_star = next(reader)
 
+    rows = list(enumerate(reader, start = 1))
+
+    stars = rows[:5] + random.sample(rows[5:],10)
+
+    """
 
     flux = []
     for i in first_star[1:]:
@@ -26,12 +31,24 @@ with test_path.open("r") as file:
     times = list(range(1,len(flux)+1))
 
     print(flux[0:3])
+
+"""
+
+    for row_num, star in stars: 
+        
+        flux = []
+        for i in stars[1:]:
+            flux.append(float(i))
+        
+        times = list(range(1,len(flux)+1))
+
+        plt.plot(figsize=(8, 4))
+        plt.plot(times,flux)
+        plt.ylabel("Flux", fontsize=15)
+        plt.xlabel("Step number", fontsize=15)
+        plt.title(f" Row")
     
-    plt.plot(times,flux)
-    plt.ylabel("Flux", fontsize=15)
-    plt.xlabel("Step number", fontsize=15)
-    plt.title(f" Row: 1 Label:{first_star[0]}")
-    plt.show()
+        plt.show()
 
 
 

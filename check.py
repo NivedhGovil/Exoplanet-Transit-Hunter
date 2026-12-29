@@ -7,7 +7,7 @@ import numpy as np
 
 test_path = Path(__file__).parent/ "data" / "exoTest.csv"
 
-fig, ax = plt.subplots(figsize=(8, 4))
+plt.plot(figsize=(8, 4))
 
 
 
@@ -27,10 +27,10 @@ with test_path.open("r") as file:
 
     print(flux[0:3])
     
-    ax.plot(times,flux)
-    ax.set_ylabel("Flux", fontsize=15)
-    ax.set_xlabel("Step number", fontsize=15)
-    ax.set_title(f" Row: 1 Label:{first_star[0]}")
+    plt.plot(times,flux)
+    plt.ylabel("Flux", fontsize=15)
+    plt.xlabel("Step number", fontsize=15)
+    plt.title(f" Row: 1 Label:{first_star[0]}")
     plt.show()
 
 
