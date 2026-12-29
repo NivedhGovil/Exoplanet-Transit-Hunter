@@ -37,7 +37,7 @@ with test_path.open("r") as file:
     for row_num, star in stars: 
         
         flux = []
-        for i in stars[1:]:
+        for i in star[1:]:
             flux.append(float(i))
         
         times = list(range(1,len(flux)+1))
