@@ -42,11 +42,11 @@ with test_path.open("r") as file:
         
         times = list(range(1,len(flux)+1))
 
-        plt.plot(figsize=(8, 4))
+        plt.figure(figsize=(8, 4))
         plt.plot(times,flux)
         plt.ylabel("Flux", fontsize=15)
         plt.xlabel("Step number", fontsize=15)
-        plt.title(f" Row")
+        plt.title(f"Row {row_num}, Label {reader[0]}")
     
         plt.show()
 
