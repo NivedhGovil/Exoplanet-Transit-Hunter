@@ -108,8 +108,9 @@ $$
 The mean has a weakness: one bad value drags it a long way (Figure 6). The median, the middle value once the list is sorted, does not care how far away a bad value is. The same idea gives a spread that bad values cannot drag, the median absolute deviation (MAD):
  
 $$
-\mathrm{MAD} = \operatorname{median}(\lvert x_i - \operatorname{median}(x) \rvert)
+\mathrm{MAD} = \mathrm{median}(\lvert x_i - \mathrm{median}(x) \rvert)
 $$
+
 
 $$
 \hat{\sigma} \approx 1.4826 \times \mathrm{MAD}
