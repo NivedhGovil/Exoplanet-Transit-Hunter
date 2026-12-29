@@ -11,28 +11,14 @@ outpath = Path(__file__).parent / "flux.png"
 
 
 with test_path.open("r") as file: 
-
-
     reader = csv.reader(file)
-    
+
     header = next(reader)
 
-
     rows = list(enumerate(reader, start = 1))
-
     stars = rows[:5] + random.sample(rows[5:],10)
 
-    """
-
-    flux = []
-    for i in first_star[1:]:
-        flux.append(float(i))
-
-    times = list(range(1,len(flux)+1))
-
-    print(flux[0:3])
-
-"""
+ 
     plt.figure(figsize=(15,8), layout="constrained")
     n = 1
     for row_num, star in stars: 
@@ -53,6 +39,7 @@ with test_path.open("r") as file:
     plt.tight_layout(pad=2.0, h_pad=2.5, w_pad=2.5)
     plt.savefig(outpath,dpi= 150)
     plt.show()
+    
 
 
 
