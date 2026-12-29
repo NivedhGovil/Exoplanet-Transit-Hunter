@@ -8,7 +8,7 @@ test_path = Path(__file__).parent/ "data" / "exoTest.csv"
 
 with test_path.open("r") as file: 
     for rank, line in enumerate(csv.reader(file)):
-        if row >= 6:
+        if rank >= 2:
             break
         
         print(line)
