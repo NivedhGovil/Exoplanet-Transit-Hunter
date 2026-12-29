@@ -34,6 +34,7 @@ with test_path.open("r") as file:
 
 """
 
+    n = 1
     for row_num, star in stars: 
         
         flux = []
@@ -42,13 +43,15 @@ with test_path.open("r") as file:
         
         times = list(range(1,len(flux)+1))
 
-        plt.figure(figsize=(8, 4))
+        plt.subplot(3,5,n)
         plt.plot(times,flux)
         plt.ylabel("Flux", fontsize=15)
         plt.xlabel("Step number", fontsize=15)
         plt.title(f"Row {row_num}, Label {star[0]}")
-    
-        plt.show()
+        n += 1
+
+    plt.tight_layout()
+    plt.show()
 
 
 
