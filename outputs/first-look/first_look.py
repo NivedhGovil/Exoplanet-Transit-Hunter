@@ -1,7 +1,6 @@
 import matplotlib.pyplot as plt
 import csv
 from pathlib import Path
-import numpy as np
 import random
 
 
