@@ -3,7 +3,7 @@
 
 ## 29 November, 2026 (3.5hrs)
 
-I went through the physics behind the project. The notes I made is in ```Notes.md```
+I went through the physics behind the project. The notes I made is in ```Physics.md```
 
 I tested my knowldge with 3 questions: 
 * **Exercise 0.1: A bigger planet.** A planet twice as wide as the Earth (radius 12,742 km) crosses the Sun. How deep is the dip, in parts per million? ```336 ppm```
@@ -28,8 +28,6 @@ I then applied my newly learnt knowledge to understand the flux graph. I coded `
 Observations: 
 A non-exoplanet star (that is, label 1) usually has continuous, straight, irregular flux noise and irregular dips. Some are high, some are low, but exoplanet stars usually have varying flux, and their dips are sometimes moderately irregular. They repeat at a period of time. 
 
-
-## 2 January, 2026
 
 
 
