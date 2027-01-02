@@ -21,16 +21,12 @@ I tested my knowldge with 3 questions:
 2. Your program will never find a planet like the Earth in this data.
      * Three dips need to be within a period of 33 days, but the Earth has a period of 365 days, so it will not be possible.
  
-### Think about it
- 
-1. Transit searches find many planets that orbit close to their stars. Give two reasons from this chapter.
-2. Your program will never find a planet like the Earth in this data. Explain why in two sentences.
 
 
-I then applied my newly learnt knowledge to understand the flux graph. I coded ```outputs/first-look/first-look.py```. I revised concepts of Matplotlib, csv and Pathlib to plot graphs comparing the step with the flux, which is saved in ```outputs/first-look/flux.png```
+I then applied my newly learnt knowledge to understand the flux graph. I coded ```first-look.py```. I revised concepts of Matplotlib, csv and Pathlib to plot graphs comparing the step with the flux, which is saved in ```outputs/first-look/flux.png``` . It initially took a lot of time as I had to recollect my knowledge of ```Matplotlib``` and ```csv```. 
 
 Observations: 
-a non-exoplanet star (that is, label 1) usually has continuous, straight, irregular flux noise and irregular dips. Some are high, some are low, but exoplanet stars usually have varying flux, and their dips are sometimes moderately irregular. They repeat at a period of time. 
+A non-exoplanet star (that is, label 1) usually has continuous, straight, irregular flux noise and irregular dips. Some are high, some are low, but exoplanet stars usually have varying flux, and their dips are sometimes moderately irregular. They repeat at a period of time. 
 
 
 
