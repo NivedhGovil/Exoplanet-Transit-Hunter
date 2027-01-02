@@ -3,7 +3,7 @@
 
 ## 29 November, 2026 (3.5hrs)
 
-I went through the physics behind the project. The notes I made is in ```Notes.md```
+I went through the physics behind the project. The notes I made is in ```Physics.md```
 
 I tested my knowldge with 3 questions: 
 * **Exercise 0.1: A bigger planet.** A planet twice as wide as the Earth (radius 12,742 km) crosses the Sun. How deep is the dip, in parts per million? ```336 ppm```
