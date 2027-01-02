@@ -29,5 +29,6 @@ Observations:
 A non-exoplanet star (that is, label 1) usually has continuous, straight, irregular flux noise and irregular dips. Some are high, some are low, but exoplanet stars usually have varying flux, and their dips are sometimes moderately irregular. They repeat at a period of time. 
 
 
+<img width="2728" height="1514" alt="image" src="https://github.com/user-attachments/assets/8be3c579-be6f-4249-885b-a04aaf107218" />
 
 
